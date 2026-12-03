@@ -1,0 +1,21 @@
+{
+  "source_url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/consumidor/consumidor_reclamacoes.zip",
+  "source_member": "reclamacoes_contexto.csv",
+  "source_extraction_date_in_file": [
+    "2025-01-10"
+  ],
+  "filter": "Ano entre 2021 e 2025 e TipoAtendimento igual a Reclamação",
+  "grouping": [
+    "Ano",
+    "Mês",
+    "AnoMês",
+    "UF",
+    "Serviço",
+    "Marca",
+    "Assunto"
+  ],
+  "source_rows_scanned": 8410179,
+  "selected_source_rows": 5450728,
+  "output_rows": 325333,
+  "total_complaints": 7883037
+}
